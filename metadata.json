@@ -1,0 +1,6 @@
+{
+  "name": "STSP Spirits India - Luxury Spirits Showcase",
+  "description": "Sophisticated Indian luxury craft spirits portfolio showcase featuring single malts, botanical gins, solera rums, tasting notes, distillery heritage, and cellar locators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --gold-primary: #a27c2c;
+    --gold-accent: #c49a45;
+    --gold-dark: #785818;
+    --amber-glow: rgba(162, 124, 44, 0.12);
+    --body-bg: #faf8f5;
+    --card-surface: #ffffff;
+    --card-surface-elevated: #fbf9f6;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: #faf8f5;
+    color: #1c1917;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .font-serif-luxury {
+    font-family: 'Cinzel', serif;
+  }
+
+  .font-cormorant {
+    font-family: 'Cormorant Garamond', serif;
+  }
+}
+
+/* Custom Luxury Gradients & Shimmers */
+.gold-gradient-text {
+  background: linear-gradient(135deg, #846117 0%, #b88628 50%, #684a0d 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.copper-gradient-text {
+  background: linear-gradient(135deg, #9a3412 0%, #c2410c 50%, #7c2d12 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gold-border {
+  border-color: rgba(162, 124, 44, 0.25);
+}
+
+.gold-border-hover:hover {
+  border-color: rgba(162, 124, 44, 0.7);
+  box-shadow: 0 0 25px rgba(162, 124, 44, 0.14);
+}
+
+.amber-glow {
+  box-shadow: 0 0 50px -10px rgba(162, 124, 44, 0.15);
+}
+
+.luxury-card {
+  background: #ffffff;
+  border: 1px solid rgba(162, 124, 44, 0.2);
+  box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.05);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f4f1ea;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d8d0c2;
+  border-radius: 4px;
+  border: 1px solid rgba(162, 124, 44, 0.2);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a27c2c;
+}
+
+@keyframes pulseSlow {
+  0%, 100% { opacity: 0.3; transform: scale(1); }
+  50% { opacity: 0.6; transform: scale(1.05); }
+}
+
+.animate-pulse-slow {
+  animation: pulseSlow 8s ease-in-out infinite;
+}
+
+
